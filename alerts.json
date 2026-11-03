@@ -971,5 +971,15 @@
     "country": "Belgium",
     "addedAt": "2026-11-03T11:09:23.550Z",
     "chatId": "1026267297"
+  },
+  {
+    "id": 1793706992387,
+    "type": "new_copy",
+    "releaseId": 1227345,
+    "title": "Protean (4) - Cultivate",
+    "year": 2002,
+    "country": "UK",
+    "addedAt": "2026-11-03T11:56:32.387Z",
+    "chatId": "1026267297"
   }
 ]
