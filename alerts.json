@@ -981,5 +981,25 @@
     "country": "UK",
     "addedAt": "2026-11-03T11:56:32.387Z",
     "chatId": "1026267297"
+  },
+  {
+    "id": 1793918969840,
+    "type": "new_copy",
+    "releaseId": 182494,
+    "title": "Shift (5) - State Of Shock",
+    "year": 2001,
+    "country": "UK",
+    "addedAt": "2026-11-05T22:49:29.840Z",
+    "chatId": "1026267297"
+  },
+  {
+    "id": 1793918975392,
+    "type": "new_copy",
+    "releaseId": 11766723,
+    "title": "Shift (5) - State Of Shock",
+    "year": 2001,
+    "country": "UK",
+    "addedAt": "2026-11-05T22:49:35.392Z",
+    "chatId": "1026267297"
   }
 ]
