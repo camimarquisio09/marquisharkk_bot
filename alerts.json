@@ -1011,5 +1011,15 @@
     "country": "Germany",
     "addedAt": "2026-11-29T21:41:54.441Z",
     "chatId": "1026267297"
+  },
+  {
+    "id": 1796133074705,
+    "type": "new_copy",
+    "releaseId": 267673,
+    "title": "Sven B. & Dave Boon - Deep Dive",
+    "year": 2003,
+    "country": "Switzerland",
+    "addedAt": "2026-12-01T13:51:14.705Z",
+    "chatId": "1026267297"
   }
 ]
